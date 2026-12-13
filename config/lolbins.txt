@@ -1,0 +1,362 @@
+# Windows LOLBins, script execution, suspicious command-line, macro, and staging indicators.
+# One match term per line. This list is intentionally curated; broad generic terms increase false positives.
+iex
+iwr
+irm
+powershell
+pwsh
+cmd.exe
+cmd /c
+mshta
+rundll32
+regsvr32
+wscript
+cscript
+certutil
+bitsadmin
+msiexec
+installutil
+regasm
+regsvcs
+msbuild
+forfiles
+odbcconf
+mavinject
+cmstp
+control.exe
+hh.exe
+presentationhost
+ieexec
+dfsvc
+curl.exe
+wget.exe
+ftp.exe
+tftp.exe
+ssh.exe
+scp.exe
+plink.exe
+pscp.exe
+python.exe
+pythonw.exe
+node.exe
+java.exe
+javaw.exe
+ruby.exe
+perl.exe
+php.exe
+7z.exe
+rar.exe
+winrar.exe
+tar.exe
+invoke-webrequest
+invoke-restmethod
+invoke-expression
+downloadstring
+downloadfile
+uploadstring
+uploadfile
+frombase64string
+encodedcommand
+frombase64string
+base64string
+rot13
+gzipstream
+deflatestream
+cryptunprotectdata
+cryptography
+decrypt
+encrypt
+persistence
+currentversion\run
+startup folder
+scheduled task
+executionpolicy bypass
+windowstyle hidden
+noprofile
+noninteractive
+net.webclient
+start-bitstransfer
+certutil -urlcache
+certutil -decode
+bitsadmin /transfer
+bitsadmin /download
+mshta http
+mshta javascript
+mshta vbscript
+rundll32 javascript
+rundll32 url.dll
+regsvr32 /s
+regsvr32 /i
+msiexec /q
+msiexec /i http
+cmd.exe /c powershell
+cmd /c mshta
+cmd /c certutil
+cmd /c bitsadmin
+cmd /c regsvr32
+start-process
+invoke-command
+invoke-item
+invoke-wmimethod
+invoke-cimmethod
+add-type
+assembly.load
+reflection.assembly
+virtualalloc
+writeprocessmemory
+createremotethread
+queueuserapc
+ntcreatethreadex
+getprocaddress
+loadlibrary
+virtualprotect
+amsiutils
+amsiinitfailed
+disable-realtimemonitoring
+add-mppreference
+exclusionpath
+sekurlsa
+mimikatz
+procdump
+lsass
+ntds.dit
+secretsdump
+lsadump
+hashdump
+dcsync
+kerberoast
+asreproast
+vssadmin delete shadows
+wbadmin delete catalog
+bcdedit /set
+wevtutil cl
+clear-eventlog
+auditpol /clear
+schtasks /create
+schtasks /delete
+sc create
+sc stop
+reg add
+reg delete
+reg save
+reg export
+net user
+net localgroup
+netsh portproxy
+netsh advfirewall
+wmic process
+win32_process
+win32_shadowcopy
+win32_eventfilter
+commandlineeventconsumer
+activescripteventconsumer
+filtertoconsumerbinding
+software\microsoft\windows\currentversion\run
+software\wow6432node\microsoft\windows\currentversion\run
+policies\explorer\run
+winlogon\shell
+winlogon\userinit
+appinit_dlls
+image file execution options
+silentprocessexit
+inprocserver32
+delegateexecute
+fodhelper
+eventvwr
+computerdefaults
+sdclt
+cmstp.exe
+ms-settings
+ms-appinstaller
+search-ms:
+ms-msdt:
+javascript:
+vbscript:
+data:application
+file://
+ftp://
+http://
+https://
+application/x-msdownload
+application/x-vbscript
+application/javascript
+activexobject
+wscript.shell
+shell.application
+outlook.application
+excel.application
+adodb.stream
+adodb.connection
+microsoft.xmlhttp
+winhttp.winhttprequest
+msxml2.xmlhttp
+msxml2.serverxmlhttp
+scripting.filesystemobject
+createobject(
+getobject(
+shell.run
+document_open
+workbook_open
+autoopen
+auto_open
+autoexec
+enable macros
+enable content
+protected view
+openaction
+/javascript
+/launch
+eval(
+document.write
+download
+credential
+password
+cookies.sqlite
+login data
+browserpassword
+wallet.dat
+keylogger
+screenshots
+clipboard
+reverse_tcp
+bind_tcp
+meterpreter
+cobalt strike
+beacon
+empire
+sliver
+payload
+stager
+loader
+dropper
+implant
+persistence
+startup folder
+scheduled task
+run key
+credential manager
+chrome user data
+edge user data
+firefox profile
+discord.com/api/webhooks
+api.telegram.org/bot
+pastebin.com
+transfer.sh
+file.io
+mega.nz
+ngrok
+serveo.net
+trycloudflare.com
+duckdns.org
+no-ip.org
+github.io
+workers.dev
+pages.dev
+vercel.app
+netlify.app
+urgent action
+verify-account
+account-verify
+password-reset
+secure-login
+update-payment
+invoice
+payment overdue
+wire transfer
+suspended account
+mailbox full
+voice message
+shared document
+view document
+login.microsoftonline.com
+accounts.google.com
+paypal.com
+appleid.apple.com
+amazon.com/ap/signin
+fromcharcode
+charcodeat
+atob(
+unescape(
+decodeuricomponent
+split('').reverse
+reverse().join
+gzipstream
+deflatestream
+memorystream
+convertto-securestring
+to-base64string
+invoke-shellcode
+invoke-mimikatz
+get-credential
+start /b
+start /min
+start-bitstransfer
+net user
+net localgroup
+whoami /all
+ipconfig /all
+systeminfo
+tasklist /v
+query user
+nltest /dclist
+dsquery
+adfind
+ldapsearch
+wecutil
+logman delete
+manage-bde
+cipher /w
+diskshadow
+esentutl
+expand.exe
+extrac32.exe
+makecab.exe
+replace.exe
+print.exe
+xwizard.exe
+msxsl.exe
+verclsid.exe
+extexport.exe
+wab.exe
+workfolders.exe
+iexpress.exe
+syncappvpublishingserver.vbs
+pubprn.vbs
+register-cimprovider
+desktopimgdownldr.exe
+infdefaultinstall.exe
+aspnet_compiler.exe
+aspnet_regiis.exe
+aspnet_state.exe
+aspnet_wp.exe
+csc.exe
+vbc.exe
+jsc.exe
+gpscript.exe
+msdeploy.exe
+run key
+shell\open\command
+url protocol
+protocol handler
+com hijack
+clsid\
+shellcode
+reverse shell
+bind shell
+named pipe
+\\.\pipe\
+win32_processstartup
+createprocess
+shellexecute
+process.start
+wininet.dll
+winhttp.dll
+urlmon.dll
+crypt32.dll
+bcrypt.dll
+ws2_32.dll
+kernel32.dll
+advapi32.dll
+user32.dll
+ole32.dll
+oleaut32.dll
